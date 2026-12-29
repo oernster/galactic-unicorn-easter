@@ -59,6 +59,9 @@ Everything tunable is a named setting near the top of `main.py`:
 - **Christmas:** Santa dancing between twinkling trees while a sleigh flies over.
   [Repo](https://github.com/oernster/galactic-unicorn-xmas) |
   [site](https://ernster.dev/galactic-unicorn-xmas/)
+- **Halloween:** a witch, hovering ghosts and laughing jack-o'-lanterns.
+  [Repo](https://github.com/oernster/galactic-unicorn-halloween) |
+  [site](https://ernster.dev/galactic-unicorn-halloween/)
 - **New Year:** a countdown, a popping champagne cork and fireworks.
   [Repo](https://github.com/oernster/galactic-unicorn-new-year) |
   [site](https://ernster.dev/galactic-unicorn-new-year/)
